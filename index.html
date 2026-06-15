@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>韩国服务器租用 | 首尔云服务器 | CN2原生IP游戏加速 - 1BGP</title>
+    <meta name="description" content="专业提供韩国服务器租用、首尔云主机。直连KT、SK、LG三大骨干网，搭配CN2极速回国线路。提供韩国原生IP，韩服游戏加速、跨境电商防关联首选。">
+    <meta name="keywords" content="韩国服务器, 韩国云服务器, 首尔服务器, 韩国原生IP, KT线路, 韩服服务器">
+    
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 引入图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6', // 科技蓝 (源自韩国国旗太极图蓝色部分，代表科技与速度)
+                        secondary: '#ef4444', // 活力红 (太极图红色部分，用作强调)
+                        darkbg: '#f8fafc',  // 极简浅灰白背景
+                        cardbg: '#ffffff'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            /* 首尔江南区/繁华都市背景，经过白化处理 */
+            background: linear-gradient(rgba(248, 250, 252, 0.85), rgba(255, 255, 255, 1)), url('https://images.unsplash.com/photo-1588714477688-cf1620c32d43?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover;
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.1), 0 10px 10px -5px rgba(59, 130, 246, 0.04);
+            border-color: #3b82f6;
+        }
+        /* 韩风极简线条装饰 */
+        .kr-line {
+            position: relative;
+        }
+        .kr-line::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(to right, #3b82f6, #ef4444);
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="bg-darkbg font-sans text-gray-800">
+
+    <!-- 极简顶部信息栏 -->
+    <div class="bg-white text-gray-500 text-xs py-2 border-b border-gray-200">
+        <div class="container mx-auto px-4 flex justify-between items-center max-w-7xl">
+            <div class="flex space-x-6 items-center">
+                <span><i class="fa-solid fa-server mr-2 text-primary"></i>首尔 Tier-3 数据中心直营</span>
+                <span><i class="fa-solid fa-phone mr-2 text-primary"></i>+1 (256) 7331188</span>
+            </div>
+            <div class="flex space-x-4 items-center">
+                <a href="https://t.me/twbyte_tom" target="_blank" class="hover:text-primary transition font-bold"><i class="fa-brands fa-telegram mr-1 text-primary"></i>TG 中韩双语技术支持</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 现代韩风导航栏 (白底，清爽) -->
+    <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100 shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center max-w-7xl">
+            <!-- Logo -->
+            <a href="https://www.1bgp.com/" class="text-3xl font-black tracking-tight text-gray-900 mr-8 flex items-center">
+                <span class="text-gray-900">1</span><span class="text-primary uppercase">bgp</span>
+            </a>
+            
+            <!-- 导航链接 -->
+            <nav class="hidden md:flex flex-1 justify-center space-x-12 lg:space-x-20 font-bold text-[15px] text-gray-600">
+                <a href="https://www.1bgp.com/" class="text-primary border-b-2 border-primary pb-1">首页</a>
+                <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition pb-1 border-b-2 border-transparent hover:border-primary">韩国云服务器</a>
+                <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition pb-1 border-b-2 border-transparent hover:border-primary">韩国物理机</a>
+                <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition pb-1 border-b-2 border-transparent hover:border-primary">大带宽专区</a>
+            </nav>
+            
+            <!-- 登录/注册/CTA -->
+            <div class="hidden md:flex items-center space-x-4 ml-8">
+                <a href="https://www.1bgp.com/user/index/login.html" class="text-gray-500 hover:text-primary font-bold transition">
+                    登录
+                </a>
+                <a href="https://www.1bgp.com/user/index/register.html" class="border border-gray-300 text-gray-600 hover:border-primary hover:text-primary px-5 py-2 rounded-full font-bold transition">
+                    免费注册
+                </a>
+                <a href="https://www.1bgp.com/index/server/" class="bg-primary hover:bg-blue-600 text-white px-6 py-2 rounded-full font-bold transition ml-2 shadow-lg shadow-blue-500/30">
+                    控制台 <i class="fa-solid fa-arrow-right ml-1 text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区域 (明亮、科技感) -->
+    <section class="hero-bg py-24 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <div class="inline-block bg-blue-50 text-primary px-4 py-1.5 rounded-full text-sm font-bold mb-6 border border-blue-100">
+                <i class="fa-solid fa-bolt mr-2 text-secondary"></i> 首尔极速骨干网直连
+            </div>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-black text-gray-900 mb-6 tracking-tight">
+                连接东亚算力中心，<br class="hidden md:block">极速 <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">韩国原生IP</span> 节点
+            </h1>
+            <p class="text-lg md:text-xl text-gray-500 mb-10 max-w-3xl mx-auto leading-relaxed">
+                深度接入 KT、SK、LG 韩国三大电信巨头，配备 CN2 GIA 高端回国路由。专为韩服游戏代理、Naver/Coupang 跨境电商矩阵打造的零延时、防关联基础设施。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="https://www.1bgp.com/index/server/" class="bg-gray-900 hover:bg-black text-white px-8 py-4 rounded-xl text-lg font-bold transition shadow-xl">
+                    选购韩国云主机
+                </a>
+                <a href="https://www.1bgp.com/index/server/" class="bg-white border-2 border-gray-200 hover:border-primary text-gray-800 hover:text-primary px-8 py-4 rounded-xl text-lg font-bold transition">
+                    查看物理机配置
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据优势模块 (干净的白底卡片) -->
+    <section class="py-12 bg-white border-y border-gray-100">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center p-4">
+                    <div class="text-4xl font-black text-primary mb-2">KT/SK/LG</div>
+                    <div class="text-gray-500 font-bold">韩国三大运营商直连</div>
+                </div>
+                <div class="text-center p-4">
+                    <div class="text-4xl font-black text-primary mb-2">~25<span class="text-xl">ms</span></div>
+                    <div class="text-gray-500 font-bold">华东地区超低Ping值</div>
+                </div>
+                <div class="text-center p-4">
+                    <div class="text-4xl font-black text-primary mb-2">100<span class="text-xl">%</span></div>
+                    <div class="text-gray-500 font-bold">首尔本土原生 IPv4</div>
+                </div>
+                <div class="text-center p-4">
+                    <div class="text-4xl font-black text-primary mb-2">10G+</div>
+                    <div class="text-gray-500 font-bold">超大国际出口带宽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 韩国服务器产品矩阵 (明亮现代风) -->
+    <section class="py-24 bg-darkbg">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="text-center mb-16 kr-line">
+                <h2 class="text-4xl font-black text-gray-900 mb-4">韩国首尔精品实例</h2>
+                <p class="text-gray-500 text-lg">专为高品质出海需求量身定制，价格透明，支持随时无缝扩容</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 产品 1 -->
+                <div class="bg-cardbg border border-gray-200 rounded-2xl p-8 card-hover relative">
+                    <div class="bg-blue-50 text-primary text-xs font-bold px-3 py-1 rounded inline-block mb-4">基础出海型</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">首尔 CN2 云主机</h3>
+                    <p class="text-gray-500 text-sm mb-6">适合跨境电商店铺 / 个人加速节点</p>
+                    <div class="mb-8 pb-6 border-b border-gray-100">
+                        <span class="text-5xl font-black text-gray-900">¥ 49</span><span class="text-gray-500 font-medium"> /月起</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-gray-600 font-medium">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 2 核 高频 CPU</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 2 GB 高速内存</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 40GB SSD 极速硬盘</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 10M CN2 GIA 直连</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 1个 纯净韩国原生 IP</li>
+                    </ul>
+                    <a href="https://www.1bgp.com/index/server/" class="block w-full bg-blue-50 text-primary hover:bg-primary hover:text-white text-center py-3.5 rounded-xl font-bold transition">立即创建实例</a>
+                </div>
+
+                <!-- 产品 2 (热销) -->
+                <div class="bg-cardbg border-2 border-primary rounded-2xl p-8 card-hover relative shadow-xl transform md:-translate-y-4">
+                    <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-primary to-secondary rounded-t-2xl"></div>
+                    <div class="absolute top-4 right-4 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full animate-pulse">游戏/高并发首选</div>
+                    
+                    <div class="bg-red-50 text-secondary text-xs font-bold px-3 py-1 rounded inline-block mb-4 mt-2">企业旗舰型</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">首尔独立物理机</h3>
+                    <p class="text-gray-500 text-sm mb-6">适合韩服游戏服务端 / 大流量站群</p>
+                    <div class="mb-8 pb-6 border-b border-gray-100">
+                        <span class="text-5xl font-black text-primary">¥ 899</span><span class="text-gray-500 font-medium"> /月起</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-gray-700 font-bold">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-secondary mr-3"></i> E5-2680 v4 (14核28线程)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-secondary mr-3"></i> 32 GB DDR4 内存</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-secondary mr-3"></i> 1TB SSD 固态硬盘</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-secondary mr-3"></i> 30M 独享直连回国带宽</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-secondary mr-3"></i> 5个 独立韩国原生 IP</li>
+                    </ul>
+                    <a href="https://www.1bgp.com/index/server/" class="block w-full bg-primary hover:bg-blue-700 text-white text-center py-3.5 rounded-xl font-bold transition shadow-lg shadow-blue-500/30">立即选购物理机</a>
+                </div>
+
+                <!-- 产品 3 -->
+                <div class="bg-cardbg border border-gray-200 rounded-2xl p-8 card-hover relative">
+                    <div class="bg-gray-100 text-gray-600 text-xs font-bold px-3 py-1 rounded inline-block mb-4">流媒体专属</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">韩国大带宽服务器</h3>
+                    <p class="text-gray-500 text-sm mb-6">适合视频分发 / 直播 / 本土化 CDN</p>
+                    <div class="mb-8 pb-6 border-b border-gray-100">
+                        <span class="text-5xl font-black text-gray-900">¥ 1599</span><span class="text-gray-500 font-medium"> /月起</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-gray-600 font-medium">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 双路 E5 高性能处理器</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 64 GB DDR4 内存</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 支持大容量存储扩展</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 100M-1Gbps 国际大带宽</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-primary mr-3"></i> 彻底解锁韩国流媒体库</li>
+                    </ul>
+                    <a href="https://www.1bgp.com/index/server/" class="block w-full border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white text-center py-3 rounded-xl font-bold transition">获取大带宽方案</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO 资讯引流区 (简约博客卡片风) -->
+    <section class="py-20 bg-white border-t border-gray-200">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="kr-line">
+                    <h2 class="text-3xl font-black text-gray-900 mb-3">韩国服务器运维与出海智库</h2>
+                    <p class="text-gray-500 text-lg">聚焦韩服游戏代理、原生IP测评及韩国本土电商防风控指南</p>
+                </div>
+                <a href="https://www.1bgp.com/" class="hidden md:inline-block text-primary font-bold hover:underline mt-4 md:mt-0">查看所有干货 <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 文章 1 -->
+                <a href="https://www.1bgp.com/" class="group block">
+                    <div class="bg-gray-100 h-48 rounded-xl mb-4 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1546874177-9e664107314e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="SEO" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-3 left-3 bg-white/90 backdrop-blur text-primary text-xs font-bold px-2 py-1 rounded">游戏加速</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-primary transition line-clamp-2">为什么搭建韩服游戏加速器，必须选用直连 KT 骨干网的服务器？</h3>
+                    <p class="text-gray-500 text-sm line-clamp-2">韩服游戏对延迟和丢包极其敏感。本文通过实测数据对比 KT、SK 线路的区别，教你如何选择最稳定的电竞级网络架构...</p>
+                </a>
+
+                <!-- 文章 2 -->
+                <a href="https://www.1bgp.com/" class="group block">
+                    <div class="bg-gray-100 h-48 rounded-xl mb-4 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="SEO" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-3 left-3 bg-white/90 backdrop-blur text-primary text-xs font-bold px-2 py-1 rounded">跨境电商</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-primary transition line-clamp-2">Coupang/Naver 韩国本土店防关联策略：韩国原生 IP 究竟有多重要？</h3>
+                    <p class="text-gray-500 text-sm line-clamp-2">做韩国本土电商，最怕因为使用广播 IP 导致全店封禁。揭秘如何利用 100% 韩国原生 IP (Native IP) 模拟真实首尔本地用户环境...</p>
+                </a>
+
+                <!-- 文章 3 -->
+                <a href="https://www.1bgp.com/" class="group block">
+                    <div class="bg-gray-100 h-48 rounded-xl mb-4 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="SEO" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-3 left-3 bg-white/90 backdrop-blur text-primary text-xs font-bold px-2 py-1 rounded">网络评测</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-primary transition line-clamp-2">韩国 CN2 GIA 服务器到大陆的 Ping 值实测，真能媲美国内机房吗？</h3>
+                    <p class="text-gray-500 text-sm line-clamp-2">韩国作为距离中国大陆最近的海外节点之一，结合 CN2 GIA 高级路由，华东地区延迟可低至 20ms。本文带你深度测评各省份访问速度...</p>
+                </a>
+
+                <!-- 文章 4 -->
+                <a href="https://www.1bgp.com/" class="group block">
+                    <div class="bg-gray-100 h-48 rounded-xl mb-4 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="SEO" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-3 left-3 bg-white/90 backdrop-blur text-primary text-xs font-bold px-2 py-1 rounded">建站干货</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-primary transition line-clamp-2">韩国免备案站群服务器多 IP 方案，外贸建站与泛解析 SEO 的底层基石</h3>
+                    <p class="text-gray-500 text-sm line-clamp-2">站长做海量关键词引流时，同 C 段 IP 会导致搜索引擎降权。提供高达上百个独立 IP 的韩国物理机是如何解决这一痛点的...</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部页脚 (干净简约的白底) -->
+    <footer class="bg-white py-12 border-t border-gray-200">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0 text-center md:text-left">
+                    <a href="https://www.1bgp.com/" class="text-2xl font-black text-gray-900 mb-2 block uppercase">1<span class="text-primary">bgp</span></a>
+                    <p class="text-sm text-gray-500 font-medium">深耕韩国首尔数据中心，提供极速、稳定、安全的亚太区云计算底层架构。</p>
+                </div>
+                <div class="flex flex-wrap justify-center md:justify-end gap-x-6 gap-y-2 text-sm font-bold text-gray-600">
+                    <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition">韩国云主机 VPS</a>
+                    <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition">首尔物理机租用</a>
+                    <a href="https://www.1bgp.com/user/index/login.html" class="hover:text-primary transition">客户控制台</a>
+                    <a href="https://t.me/twbyte_tom" target="_blank" class="hover:text-primary transition">TG 中韩技术支持</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-100 flex justify-between items-center text-xs text-gray-400 font-bold">
+                <span>&copy; 2026 OneBGP. All Rights Reserved.</span>
+                <div class="flex space-x-2">
+                    <span class="bg-gray-100 px-2 py-1 rounded">KT</span>
+                    <span class="bg-gray-100 px-2 py-1 rounded">SK</span>
+                    <span class="bg-gray-100 px-2 py-1 rounded">CN2 GIA</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
